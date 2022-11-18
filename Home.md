@@ -68,7 +68,6 @@ Los valores que tendra son
 - 0 = sin errores
 - 1 = se pidio una funcion que no existe
 - 2 = se pidio un producto que no existe
-- 3 = se pidio una cantidad de producto invalida
-- 4 = se intento extraer una cantidad de producto que no existe en el modula
-- 5 = error de conexion
-- 6 = error del modula o de odoo
+- 3 = se intento extraer una cantidad de producto que no existe en el modula
+- 4 = error de conexion
+- 5 = error del modula o de odoo
