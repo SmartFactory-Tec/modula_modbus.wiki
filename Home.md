@@ -40,10 +40,10 @@ El cuarto regustrio representa el ancho del producto
 
 El quinto regiustro representa la altura del producto
 
-### discrete input
+### Discrete input
 Solo se tiene un registro de este tipo, este registro tomara el valor de 1 cuando una persona este usando o escribiendo algun registro en el modula, esto para que otros usuarios puedan visualizar que el modula este en uso y no intenten usar al mismo tiempo
 
-### coil - CALL
+### Coil - CALL
 Este registro es la confirmacion de la funcion o el pedido, mientras este registro este en 0 se podra modificar los holding register sin que el modula se mueva, una vez que este registro tome el valor de 1 el modula ejecutara la accion que se este indicando en el primer holding register, para devolver la bandeja de manera que la accion sea realizada por el modula sera la siguiente:
 
 
