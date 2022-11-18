@@ -1,10 +1,5 @@
-# Indice
+# Registros modbus para modula
 
-## Registros modbus para modula
-1. Holding registers
-2. Input register
-3. discrete input
-4. coil - CALL
 
 ### Holding registers
 La librería cuenta con 3 registros de este tipo, en estos registros se almacenara la información necesaria para realizar un pedido hacia el modula. Sin embargo el pedido no se realizara hasta que el registro de tipo coil tenga el valor de 1.
