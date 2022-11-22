@@ -75,7 +75,7 @@ server.write_multiple_coil([0,[1]])
 server.write_multiple_registers(0,[3,0,0])
 server.write_multiple_coil([0,[1]])
 
-#print(str(server.read_holding_registers(0,3)) + str(server.read_coils(0,1)) + str(server.read_discrete_inputs(0,1)) + str(server.read_input_registers(0,5)))
+print(str(server.read_holding_registers(0,3)) + str(server.read_coils(0,1)) + str(server.read_discrete_inputs(0,1)) + str(server.read_input_registers(0,5)))
 ```
 
 ### Manejo de errores
