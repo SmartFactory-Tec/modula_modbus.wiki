@@ -58,9 +58,26 @@ server = ModbusClient(host=myhost,port=myport)
 
 server.write_multiple_registers(0,[4,0,0])
 server.write_multiple_coil([0,[1]])
-
-
 ```
+
+Un ejemplo de como solicitar el estatus de la bandeja seria el siguiente:
+
+```python
+from pyModbusTCP.client import ModbusClient
+myhost = #direccion ip
+myport = #puerto
+server = ModbusClient(host=myhost,port=myport)
+
+
+server.write_multiple_registers(0,[1,1,1])
+server.write_multiple_coil([0,[1]])
+
+server.write_multiple_registers(0,[4,0,0])
+server.write_multiple_coil([0,[1]])
+
+#print(str(server.read_holding_registers(0,3)) + str(server.read_coils(0,1)) + str(server.read_discrete_inputs(0,1)) + str(server.read_input_registers(0,5)))
+```
+
 ### Manejo de errores
 Cada vez que se tenga un error se pondrán todos los registros a un valor de 0 a excepción del input register numero 6, este se actualizara con el error que se haya tenido al momento de realizar un pedido, y se volverá a poner en 0 (estado sin errores) cuando se haga uso de otra función nuevamente.
 
